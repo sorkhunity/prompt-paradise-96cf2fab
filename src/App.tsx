@@ -108,7 +108,13 @@ export default function App() {
           </div>
         </div>
 
-        {/* Mobile menu dropdown */}
+        {/* Brand Theme Bar / Info requested by user */}
+        <div className="bg-[#1D24CA] text-[#F9E8C9] py-1.5 px-4 text-center text-xs font-semibold flex flex-wrap items-center justify-center gap-6 shadow-inner">
+          <span className="flex items-center gap-1.5"><span className="inline-block w-3 h-3 rounded-full bg-[#201658] border border-[#98ABEE]"></span>سرمه‌ای تیره	#201658</span>
+          <span className="flex items-center gap-1.5"><span className="inline-block w-3 h-3 rounded-full bg-[#1D24CA] border border-[#F9E8C9]"></span>آبی پررنگ	#1D24CA</span>
+          <span className="flex items-center gap-1.5"><span className="inline-block w-3 h-3 rounded-full bg-[#98ABEE]"></span>آبی روشن	#98ABEE</span>
+          <span className="flex items-center gap-1.5"><span className="inline-block w-3 h-3 rounded-full bg-[#F9E8C9]"></span>کرم روشن	#F9E8C9</span>
+        </div>
         {mobileMenuOpen && (
           <div className="border-t border-white/10 bg-[#98ABEE] px-4 py-4 md:hidden space-y-3">
             <button onClick={() => { setActiveTab('home'); setMobileMenuOpen(false); }} className="block w-full text-right text-sm font-medium py-1">صفحه اصلی</button>
