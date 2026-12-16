@@ -1,2 +1,8 @@
-# prompt-paradise-96cf2fab
-Prompt Paradise — built with Sorkh.app
+# Prompt Paradise
+
+Built with Sorkh.app Make.
+
+```
+npm install
+npm run dev
+```
