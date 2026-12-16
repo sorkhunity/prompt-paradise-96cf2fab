@@ -1,3 +1,4 @@
+import OrganizationServices from "./components/OrganizationServices";
 import React, { useState } from 'react';
 import { Sparkles, BookOpen, Layers, Award, Terminal, ArrowRight, CheckCircle2, User, Lock, ExternalLink, Menu, X, Shield, Star, Play, Compass, DollarSign, MessageSquare } from 'lucide-react';
 
@@ -119,7 +120,8 @@ export default function App() {
             <button onClick={() => { setActiveTab('admin'); setMobileMenuOpen(false); }} className="block w-full text-right text-sm font-medium py-1">پنل مدیریت</button>
           </div>
         )}
-      </header>
+      <OrganizationServices business={"Prompt Paradise"} />
+</header>
 
       {/* MAIN CONTENT */}
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 space-y-12">
