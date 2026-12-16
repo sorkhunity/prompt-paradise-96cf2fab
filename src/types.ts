@@ -4,15 +4,17 @@ export interface UserProfile {
   email: string;
   role: 'owner' | 'admin' | 'member';
   status: 'active' | 'suspended';
-  profile: {
+  needsProfile?: boolean;
+  profile?: {
     educationLevel?: string;
     aiSkillLevel?: string;
     goal?: string;
+    [key: string]: any;
   };
   plan?: {
     id: string;
     name: string;
-    status: 'pending' | 'approved' | 'rejected';
+    status: 'pending' | 'approved' | 'rejected' | 'cancelled';
     updated_at: string;
   };
   created_at: string;
@@ -52,14 +54,14 @@ export interface InspirationItem {
 
 export interface PurchaseRequest {
   id: string;
-  userId: string;
-  userName: string;
-  userEmail: string;
+  userId?: string;
+  userName?: string;
+  userEmail?: string;
   planId: string;
   planName: string;
   amount: number;
   currency: string;
-  status: 'pending' | 'approved' | 'rejected';
+  status: 'pending' | 'approved' | 'rejected' | 'cancelled';
   note?: string;
   created_at: string;
 }
@@ -70,6 +72,18 @@ export interface ContentItem {
   title: string;
   body: string;
   mediaPath?: string;
+  mediaUrl?: string;
   status: 'draft' | 'published';
   created_at: string;
+}
+
+declare global {
+  interface Window {
+    auth?: any;
+    db?: any;
+    ai?: any;
+  }
+  const auth: any;
+  const db: any;
+  const ai: any;
 }
