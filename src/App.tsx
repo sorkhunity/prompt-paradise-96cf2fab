@@ -1,3 +1,4 @@
+import SorkhAccountCenter from "./components/SorkhAccountCenter";
 import OrganizationServices from "./components/OrganizationServices";
 import React, { useState } from 'react';
 import { Sparkles, BookOpen, Layers, Award, Terminal, ArrowRight, CheckCircle2, User, Lock, ExternalLink, Menu, X, Shield, Star, Play, Compass, DollarSign, MessageSquare } from 'lucide-react';
@@ -53,7 +54,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#201658] text-[#ffffff] font-sans selection:bg-[#1D24CA] selection:text-white" dir="rtl">
+    <div className="min-h-screen bg-[#201658] text-[#98ABEE] font-sans selection:bg-[#1D24CA] selection:text-[#98ABEE]" dir="rtl">
       {/* HEADER */}
       <header className="sticky top-0 z-40 bg-[#0284C7] text-white shadow-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
@@ -647,6 +648,7 @@ export default function App() {
           </div>
         </div>
       )}
-    </div>
+    <SorkhAccountCenter login={true} admin={true} />
+</div>
   );
 }
