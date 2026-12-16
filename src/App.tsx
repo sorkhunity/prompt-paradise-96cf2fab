@@ -53,7 +53,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F1F5F9] text-[#0F172A] font-sans selection:bg-[#0284C7] selection:text-white" dir="rtl">
+    <div className="min-h-screen bg-[#201658] text-[#ffffff] font-sans selection:bg-[#1D24CA] selection:text-white" dir="rtl">
       {/* HEADER */}
       <header className="sticky top-0 z-40 bg-[#0284C7] text-white shadow-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
