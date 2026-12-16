@@ -1,6 +1,7 @@
 import OrganizationServices from "./components/OrganizationServices";
 import React, { useState } from 'react';
 import { Sparkles, BookOpen, Layers, Award, Terminal, ArrowRight, CheckCircle2, User, Lock, ExternalLink, Menu, X, Shield, Star, Play, Compass, DollarSign, MessageSquare } from 'lucide-react';
+import userPhoto_9f406baddaaf688271e016_1 from "./assets/user-image-53c18408949f406baddaaf688271e016-1";
 
 export default function App() {
   const [authModalOpen, setAuthModalOpen] = useState(false);
@@ -58,9 +59,7 @@ export default function App() {
       <header className="sticky top-0 z-40 bg-[#0284C7] text-white shadow-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 shadow-inner">
-              <Sparkles className="h-6 w-6 text-white" />
-            </div>
+            <img src={userPhoto_9f406baddaaf688271e016_1} alt="Image" className="h-10 w-10 rounded-xl shadow-inner object-contain" />
             <div>
               <span className="text-lg font-black tracking-tight">Prompt Paradise</span>
               <span className="block text-[10px] text-white/80">بهشت پرامپت‌نویسی هوش مصنوعی</span>
