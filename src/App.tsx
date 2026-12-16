@@ -120,7 +120,6 @@ export default function App() {
             <button onClick={() => { setActiveTab('admin'); setMobileMenuOpen(false); }} className="block w-full text-right text-sm font-medium py-1">پنل مدیریت</button>
           </div>
         )}
-      <OrganizationServices business={"Prompt Paradise"} />
 </header>
 
       {/* MAIN CONTENT */}
@@ -525,6 +524,9 @@ export default function App() {
         </div>
         <div className="mx-auto max-w-7xl px-4 sm:px-6 mt-8 pt-6 border-t border-[#0F172A] text-center text-xs text-neutral-500">
           Prompt Paradise — تمام حقوق محفوظ است © ۱۴۰۳
+        </div>
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-3 px-4 pt-4">
+          <OrganizationServices business={"Prompt Paradise"} />
         </div>
       </footer>
 
